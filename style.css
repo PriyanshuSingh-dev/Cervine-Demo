@@ -26,6 +26,14 @@ body {
     z-index: 5;
 }
 
+.logo {
+    cursor: pointer;
+}
+
+.logo img {
+    height: 60px;
+}
+
 .nav-elements-container {
     display: flex;
     flex-direction: row;
@@ -196,9 +204,10 @@ body {
 }
 
 .banks-heading {
+    color: #00316a;
     font-size: 36px;
-    font-weight: 600;
-    color: #323232;
+    font-weight: 800;
+    letter-spacing: 1px;
     margin-bottom: 40px;
 }
 
@@ -213,6 +222,54 @@ body {
     width: 150px;
     height: auto;
     object-fit: contain;
+}
+
+/* achivements section */
+
+#achievements {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 40px;
+    padding: 100px 0 50px;
+}
+
+.achievements-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+}
+
+.count {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.count img {
+    height: 90px;
+}
+
+.num {
+    font-size: 40px;
+    font-weight: 800;
+    color: #e47200;
+}
+
+.achievements-item h2 {
+    color: #00316a;
+    font-size: 28px;
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+.achievements-item h4 {
+    font-size: 18px;
+    color: #4b4b4b;
+    font-weight: 500;
+    text-align: center;
 }
 
 /* cta section */
@@ -582,7 +639,7 @@ body {
     align-items: center;
     flex-direction: column;
     background-color: #fef8f0;
-    padding: 80px 0;
+    padding: 80px 0 50px;
 }
 
 #Review h1 {
@@ -645,6 +702,53 @@ body {
     color: #89898b;
     font-weight: 400;
     font-size: 18px;
+}
+
+/* apply process section */
+
+#apply-process {
+    padding: 80px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#apply-process h1 {
+    color: #00316a;
+    font-size: 44px;
+    margin-bottom: 50px;
+}
+
+.process-container {
+    border: 2px solid #e3e3e3;
+    border-radius: 20px;
+    padding: 30px;
+    width: 80%;
+    margin-bottom: 40px;
+    display: flex;
+    flex-direction: row;
+}
+
+.process-container:nth-child(3) {
+    flex-direction: row-reverse;
+}
+
+.process-content {
+    height: 100%;
+    width: 50%;
+}
+
+.process-content h2 {
+    color: #982600;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.process-content h3 {
+    color: #5d5d5d;
+    font-size: 19px;
+    font-weight: 500;
 }
 
 /* apply section */
@@ -820,7 +924,7 @@ body {
 
 .footer {
     background-color: #000037;
-    padding: 80px 150px 40px;
+    padding: 100px 150px 40px;
     color: #dbdbe0;
 }
 
@@ -830,6 +934,15 @@ body {
     justify-content: space-between;
     border-bottom: 1px solid #969393;
     padding-bottom: 30px;
+}
+
+.logo-img {
+    margin-bottom: 30px;
+    margin-top: -35px;
+}
+
+.logo-img img {
+    height: 110px;
 }
 
 .product .heading,
@@ -889,7 +1002,7 @@ body {
     flex-direction: row;
     gap: 20px;
     font-size: 18px;
-    margin-bottom: 10px;
+    margin-bottom: 15px;
 }
 
 .footer-bottom ul li {
@@ -899,7 +1012,7 @@ body {
 .footer-bottom h3 {
     font-size: 17px;
     font-weight: 500;
-    margin-bottom: 10px;
+    margin-bottom: 15px;
 }
 
 .footer-bottom h4 {
