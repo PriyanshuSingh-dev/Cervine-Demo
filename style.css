@@ -75,6 +75,7 @@ body {
     flex-direction: row;
     align-items: center;
     justify-content: space-evenly;
+    background: linear-gradient(to right, #ffffff, #fefbf4);
 }
 
 .container {
@@ -133,7 +134,10 @@ body {
 }
 
 .content h1 {
-    color: #1b5389;
+    background: linear-gradient(to right, #163b6d, #4a8ac3);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
     font-size: 64px;
     text-transform: capitalize;
     font-weight: 700;
@@ -200,12 +204,12 @@ body {
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    padding: 50px 0;
+    padding: 40px 0 80px;
 }
 
 .banks-heading {
     color: #00316a;
-    font-size: 36px;
+    font-size: 38px;
     font-weight: 800;
     letter-spacing: 1px;
     margin-bottom: 40px;
@@ -232,6 +236,7 @@ body {
     justify-content: center;
     gap: 40px;
     padding: 100px 0 50px;
+    background-color: #fefaf5;
 }
 
 .achievements-item {
@@ -260,14 +265,14 @@ body {
 
 .achievements-item h2 {
     color: #00316a;
-    font-size: 28px;
+    font-size: 26px;
     font-weight: 600;
-    margin-top: 15px;
+    margin-top: 20px;
 }
 
 .achievements-item h4 {
     font-size: 18px;
-    color: #4b4b4b;
+    color: #7f7f7f;
     font-weight: 500;
     text-align: center;
 }
@@ -275,7 +280,7 @@ body {
 /* cta section */
 
 #cta {
-    height: 70vh;
+    padding: 120px 0;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -286,6 +291,7 @@ body {
     color: #00316a;
     font-size: 44px;
     font-weight: 700;
+    text-transform: capitalize;
 }
 
 .sub-heading {
@@ -296,7 +302,7 @@ body {
 }
 
 .description {
-    color: #3c3c3c;
+    color: #4d4d4d;
     font-size: 20px;
     font-weight: 400;
     margin-top: 30px;
@@ -315,7 +321,7 @@ body {
 .cta-btn-1 {
     background-color: #fea332;
     color: #000;
-    padding: 12px 24px;
+    padding: 14px 24px;
     border: none;
     font-size: 18px;
     font-weight: 500;
@@ -345,7 +351,7 @@ body {
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    padding: 60px 0;
+    padding: 20px 0;
 }
 
 #random h1 {
@@ -433,12 +439,39 @@ body {
 }
 
 .compare-sub-heading-1 {
-    border: 2px solid #fefefe;
+    display: inline-block;
     color: #fefefe;
     border-radius: 20px;
     padding: 10px 20px;
     font-size: 18px;
     margin-bottom: 20px;
+    position: relative;
+    z-index: 0;
+    overflow: hidden;
+}
+
+.compare-sub-heading-1::before {
+    content: "";
+    position: absolute;
+    top: -1px;
+    left: -1px;
+    right: -1px;
+    bottom: -1px;
+    border-radius: 40px;
+    background: linear-gradient(to right, #0b1a67, #fff, #0b1a67);
+    z-index: -1;
+}
+
+.compare-sub-heading-1::after {
+    content: "";
+    position: absolute;
+    top: 1px;
+    left: 1px;
+    right: 1px;
+    bottom: 1px;
+    background: #03043d;
+    border-radius: 40px;
+    z-index: -1;
 }
 
 .compare-main-heading {
@@ -454,7 +487,7 @@ body {
 .compare-sub-heading-2 {
     color: #b2b2b2;
     font-size: 19px;
-    margin-top: 10px;
+    margin-top: 20px;
     font-weight: 500;
 }
 
@@ -481,7 +514,7 @@ body {
     flex-direction: row;
     justify-content: center;
     gap: 60px;
-    padding: 100px 0;
+    padding: 60px 0 100px;
 }
 
 .customer-content h3 {
@@ -524,6 +557,7 @@ body {
 .list-item p {
     color: #3c3c3c;
     font-size: 18px;
+    font-weight: 500;
 }
 
 .customer-list-container {
@@ -758,7 +792,7 @@ body {
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
-    padding: 80px 150px;
+    padding: 80px 120px;
 }
 
 .apply-content-sub-heading-1 {
@@ -784,8 +818,8 @@ body {
 .apply-content-sub-heading-2 {
     color: #3c3c3c;
     font-size: 20px;
-    font-weight: 400;
-    margin-bottom: 30px;
+    font-weight: 500;
+    margin-bottom: 40px;
 }
 
 #Apply-now button {
@@ -795,8 +829,8 @@ body {
     padding: 15px 40px;
     border-radius: 10px;
     width: 250px;
-    font-size: 20px;
-    font-weight: 500;
+    font-size: 18px;
+    font-weight: 400;
     margin-bottom: 50px;
     cursor: pointer;
 }
@@ -832,6 +866,11 @@ body {
     align-items: center;
 }
 
+.info-icon span {
+    color: #fef6eb;
+    font-size: 26px;
+}
+
 .info-icon i {
     color: #fef6eb;
     font-size: 18px;
@@ -843,13 +882,13 @@ body {
 
 .info-content p {
     color: #666666;
-    font-size: 16px;
+    font-size: 14px;
 }
 
 .info-content h3 {
-    color: #000;
-    font-size: 18px;
-    font-weight: 500;
+    color: #343435;
+    font-size: 17px;
+    font-weight: 600;
     margin: 0;
 }
 
@@ -884,7 +923,7 @@ body {
 }
 
 .question-wrap {
-    border-bottom: 2px solid #cbcbcb;
+    border-bottom: 3px solid #cbcbcb;
     margin-bottom: 20px;
 }
 
@@ -906,7 +945,13 @@ body {
 
 .question i {
     color: #3c3c3c;
-    font-size: 18px;
+    font-size: 20px;
+    transition: all 0.3s ease;
+}
+
+.question i.active {
+    transform: rotate(45deg);
+    transition: all 0.3s ease;
 }
 
 .answer {
@@ -951,6 +996,7 @@ body {
     font-size: 24px;
     font-weight: 600;
     margin-bottom: 15px;
+    color: #c3dff6;
 }
 
 .product ul,
@@ -968,6 +1014,12 @@ body {
     cursor: pointer;
 }
 
+.product li:hover,
+.about li:hover,
+.footer-bottom ul li:hover {
+    text-decoration: underline;
+}
+
 .social-links {
     display: flex;
     flex-direction: row;
@@ -977,11 +1029,18 @@ body {
 .icon-wrap {
     background-color: #e6f3fe;
     padding: 10px 12px;
+    height: 44px;
+    width: 45px;
     border-radius: 6px;
     display: flex;
     justify-content: center;
     align-items: center;
     cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.icon-wrap:hover {
+    transform: scale(1.1);
 }
 
 .icon-wrap i {
@@ -1000,7 +1059,7 @@ body {
 .footer-bottom ul {
     display: flex;
     flex-direction: row;
-    gap: 20px;
+    gap: 30px;
     font-size: 18px;
     margin-bottom: 15px;
 }
@@ -1017,4 +1076,25 @@ body {
 
 .footer-bottom h4 {
     font-weight: 500;
+}
+
+/* whatsapp button */
+
+.whats-app {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 20px;
+    right: 20px;
+    background-color: rgb(57, 137, 42);
+    color: #FFF;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 35px;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    cursor: pointer;
 }
