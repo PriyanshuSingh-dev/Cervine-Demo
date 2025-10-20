@@ -4,12 +4,24 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    scroll-behavior: smooth;
     font-family: "Poppins", sans-serif;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
     background-color: #fefdfa;
+}
+
+html,
+body {
+    overflow-y: auto;
+    overflow-x: hidden;
 }
 
 /* navbar */
@@ -412,6 +424,7 @@ body {
     align-items: center;
     padding: 80px 0;
 }
+
 
 .compare-div {
     background-color: #000037;
@@ -922,6 +935,13 @@ body {
     font-weight: 500;
 }
 
+.faq-container {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 1000px;
+}
+
 .question-wrap {
     border-bottom: 3px solid #cbcbcb;
     margin-bottom: 20px;
@@ -947,6 +967,7 @@ body {
     color: #3c3c3c;
     font-size: 20px;
     transition: all 0.3s ease;
+    margin-left: 40px;
 }
 
 .question i.active {
@@ -1097,4 +1118,382 @@ body {
     justify-content: center;
     z-index: 9999;
     cursor: pointer;
+}
+
+/* responsivenesss */
+
+@media (max-width: 1250px) {
+
+    /* achievements section */
+
+    #achievements {
+        gap: 20px;
+    }
+
+    .achievements-item h2 {
+        font-size: 22px;
+    }
+
+    .achievements-item h4 {
+        font-size: 16px;
+    }
+
+    /* compare section */
+
+    .compare-div {
+        width: 90%;
+        padding: 50px;
+    }
+
+    .compare-image {
+        margin-left: -100px;
+    }
+
+    .compare-image img {
+        width: 450px;
+    }
+
+    /* apply section */
+
+    #Apply-now {
+        padding: 80px 60px;
+    }
+
+    /* footer */
+
+    .footer {
+        padding: 80px 50px 40px;
+    }
+}
+
+@media (max-width: 1200px) {
+
+    /* compare section */
+
+    .compare-main-heading {
+        font-size: 32px;
+    }
+
+    .compare-sub-heading-1,
+    .compare-content button {
+        font-size: 17px;
+    }
+
+    .compare-sub-heading-2 {
+        font-size: 17px;
+        margin-left: 30px;
+        text-align: right;
+    }
+
+    /* faq section */
+
+    .faq-container {
+        width: 80%;
+    }
+
+    .question,
+    .answer {
+        width: 100%;
+    }
+
+    /* footer */
+
+    .footer-top {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 1100px) {
+
+    /* achievements section */
+
+    #achievements {
+        flex-wrap: wrap;
+        gap: 40px;
+    }
+
+    .achievements-item {
+        width: 40%;
+    }
+}
+
+@media (max-width: 900px) {
+
+    /* compare section */
+
+    .compare-div {
+        flex-direction: column;
+    }
+
+    .compare-image {
+        margin-left: 0;
+    }
+
+    .compare-content {
+        align-items: center;
+        margin-top: 40px;
+    }
+
+    .compare-main-heading,
+    .compare-sub-heading-2 {
+        text-align: center;
+    }
+
+    /* faq section */
+
+    #FAQ h2 {
+        font-size: 35px;
+        padding: 0 30px;
+    }
+
+    #FAQ p {
+        padding: 0 30px;
+    }
+
+    .faq-container {
+        width: 90%;
+    }
+
+    .question h3 {
+        font-size: 18px;
+    }
+
+    .question i {
+        font-size: 18px;
+    }
+
+    .answer span {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 800px) {
+
+    /* cta section */
+
+    #cta {
+        padding: 80px 0;
+    }
+
+    .cta-heading {
+        font-size: 35px;
+    }
+
+    .sub-heading {
+        font-size: 18px;
+    }
+
+    .description {
+        font-size: 18px;
+        max-width: 80%;
+    }
+
+    .button-group {
+        gap: 20px;
+    }
+
+    .cta-btn-1 {
+        font-size: 16px;
+        padding: 10px 20px;
+    }
+
+    .cta-btn-2 {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 700px) {
+
+    /* achievements section */
+
+    #achievements {
+        padding: 70px 0 50px;
+    }
+
+    /* compare section */
+
+    #compare {
+        padding: 60px 0;
+    }
+
+    .compare-main-heading {
+        font-size: 26px;
+    }
+
+    .compare-sub-heading-1,
+    .compare-content button {
+        font-size: 16px;
+    }
+
+    .compare-sub-heading-2 {
+        font-size: 16px;
+        margin-left: 0;
+    }
+
+    .compare-content button {
+        padding: 10px 40px;
+    }
+
+    /* faq section */
+
+    #FAQ h2 {
+        font-size: 30px;
+    }
+
+    #FAQ p {
+        font-size: 16px;
+        text-align: center;
+        margin: 10px 0 30px;
+    }
+
+    .question-wrap {
+        margin-bottom: 15px;
+    }
+
+    .question {
+        padding: 20px 5px;
+    }
+
+    /* footer */
+
+    .footer {
+        padding: 80px 30px 40px;
+    }
+
+    .footer-top {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .social-links {
+        margin-bottom: 15px;
+    }
+
+    .icon-wrap {
+        height: 40px;
+        width: 40px;
+    }
+
+    .icon-wrap i {
+        font-size: 20px;
+    }
+
+    .product .heading,
+    .about .heading,
+    .contact .heading {
+        font-size: 22px;
+        margin-bottom: 13px;
+    }
+
+    .product li,
+    .about li,
+    .contact li {
+        margin-bottom: 13px;
+        font-size: 17px;
+    }
+
+    .logo-img {
+        margin-bottom: 20px;
+        margin-top: -20px;
+    }
+
+    .logo-img img {
+        height: 90px;
+    }
+
+    .footer-bottom ul {
+        font-size: 16px;
+        gap: 20px;
+    }
+
+    .footer-bottom h3 {
+        font-size: 15px;
+        margin-bottom: 12px;
+    }
+
+    .footer-bottom h4 {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    /* achievements section */
+
+    #achievements {
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .achievements-item {
+        width: 80%;
+    }
+
+    /* compare section */
+
+    .compare-image img {
+        width: 400px;
+    }
+
+    .compare-content {
+        margin-top: 20px;
+    }
+
+    /* cta section */
+
+    .cta-heading {
+        font-size: 30px;
+        text-align: center;
+        padding: 0 20px;
+    }
+
+    .sub-heading {
+        font-size: 17px;
+        padding: 0 20px;
+        text-align: center;
+    }
+
+    .description {
+        font-size: 17px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    /* compare section */
+
+    .compare-content button {
+        padding: 10px 25px;
+    }
+
+    /* compare section */
+
+    .compare-image img {
+        width: 350px;
+    }
+
+    /* faq section */
+
+    #FAQ h2 {
+        font-size: 26px;
+        text-align: center;
+    }
+
+    /* cta section */
+
+    .button-group {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 400px) {
+
+    /* compare section */
+
+    .compare-image img {
+        width: 300px;
+    }
 }
