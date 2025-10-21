@@ -79,10 +79,26 @@ body {
     background-color: transparent;
 }
 
+/* menu buttons */
+
+.menu-btn,
+.menu-btn-2 {
+    font-size: 30px;
+    z-index: 2;
+    cursor: pointer;
+    position: absolute;
+    right: 30px;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.menu-btn {
+    display: none;
+}
+
 /* home section */
 
 #home {
-    height: 100vh;
+    min-height: 100vh;
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -226,6 +242,7 @@ body {
     letter-spacing: 1px;
     margin-bottom: 40px;
 }
+
 
 .banks-logos {
     display: flex;
@@ -388,8 +405,8 @@ body {
 }
 
 .feature-icon {
-    height: 30px;
-    width: 30px;
+    min-height: 30px;
+    min-width: 30px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -424,7 +441,6 @@ body {
     align-items: center;
     padding: 80px 0;
 }
-
 
 .compare-div {
     background-color: #000037;
@@ -905,6 +921,7 @@ body {
     margin: 0;
 }
 
+
 .apply-content-image img {
     width: 600px;
 }
@@ -1082,7 +1099,7 @@ body {
     flex-direction: row;
     gap: 30px;
     font-size: 18px;
-    margin-bottom: 15px;
+    margin-bottom: 30px;
 }
 
 .footer-bottom ul li {
@@ -1093,6 +1110,7 @@ body {
     font-size: 17px;
     font-weight: 500;
     margin-bottom: 15px;
+    text-align: center;
 }
 
 .footer-bottom h4 {
@@ -1124,6 +1142,39 @@ body {
 
 @media (max-width: 1250px) {
 
+    /* home section */
+
+    #home {
+        padding: 0 60px;
+    }
+
+    .customer-img-container img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .content h2 {
+        font-size: 40px;
+    }
+
+    .content h1 {
+        font-size: 50px;
+    }
+
+    .content p {
+        font-size: 18px;
+    }
+
+    .apply-now-btn {
+        font-size: 18px;
+        padding: 12px;
+        margin-top: 25px;
+    }
+
+    .home-image img {
+        height: 350px;
+    }
+
     /* achievements section */
 
     #achievements {
@@ -1153,6 +1204,18 @@ body {
         width: 450px;
     }
 
+    /* cusotmer section */
+
+    #customer {
+        flex-direction: column;
+        padding: 0 60px 80px;
+        gap: 40px;
+    }
+
+    .customer-list-container {
+        width: 100%;
+    }
+
     /* apply section */
 
     #Apply-now {
@@ -1167,6 +1230,24 @@ body {
 }
 
 @media (max-width: 1200px) {
+
+    /* navbar */
+
+    .navbar {
+        padding: 25px 80px;
+    }
+
+    /* banks section */
+
+    .banks-heading {
+        font-size: 32px;
+    }
+
+    /* random section */
+
+    .features-container {
+        padding: 0 30px;
+    }
 
     /* compare section */
 
@@ -1207,6 +1288,55 @@ body {
 
 @media (max-width: 1100px) {
 
+    /* navbar */
+
+    .logo img {
+        height: 50px;
+    }
+
+    .nav-list {
+        gap: 25px;
+    }
+
+    .nav-list li a {
+        font-size: 18px;
+    }
+
+    .get-started {
+        padding: 8px 16px;
+        font-size: 16px;
+    }
+
+    /* home section */
+
+    #home {
+        padding: 0 40px;
+    }
+
+    .content h2 {
+        font-size: 35px;
+        margin-bottom: 3px;
+    }
+
+    .content h1 {
+        font-size: 45px;
+    }
+
+    .home-image img {
+        height: 320px;
+    }
+
+    /* banks section */
+
+    .banks-heading {
+        font-size: 32px;
+        margin-bottom: 30px;
+    }
+
+    .banks-logos img {
+        width: 130px;
+    }
+
     /* achievements section */
 
     #achievements {
@@ -1217,9 +1347,177 @@ body {
     .achievements-item {
         width: 40%;
     }
+
+    /* random section */
+
+    #random h1 {
+        font-size: 38px;
+    }
+
+    /* customer section */
+
+    .customer-content h3 {
+        font-size: 18px;
+        margin-bottom: 5px;
+    }
+
+    .customer-content h1 {
+        font-size: 32px;
+        margin-bottom: 10px;
+        letter-spacing: 0;
+    }
+
+    .customer-content h2 {
+        font-size: 18px;
+        margin-bottom: 30px;
+    }
+
+    .list {
+        padding-top: 30px;
+    }
+
+    .list-item p {
+        font-size: 17px;
+    }
 }
 
+@media (max-width: 1000px) {
+
+    /* navbar */
+
+    .navbar {
+        padding: 25px 50px;
+    }
+
+    /* home section */
+
+    #home {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .customer-img-container img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .container {
+        margin-top: 70px;
+    }
+
+    .content h2 {
+        font-size: 40px;
+    }
+
+    .content h1 {
+        font-size: 55px;
+    }
+
+    .content p {
+        font-size: 19px;
+    }
+
+    .apply-now-btn {
+        font-size: 18px;
+        padding: 12px;
+        margin-top: 30px;
+    }
+
+    .home-image img {
+        height: 400px;
+    }
+
+    /* banks section */
+
+    #banks {
+        padding: 60px 0 80px;
+    }
+
+    .banks-logos {
+        gap: 30px;
+        padding: 0 20px;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .banks-logos img {
+        width: 150px;
+    }
+}
+
+/* navbar toogles here */
+
 @media (max-width: 900px) {
+
+    /* navbar */
+
+    .menu-btn {
+        display: block;
+    }
+
+    .menu-btn,
+    .menu-btn-2 {
+        right: 30px;
+    }
+
+    .hidden {
+        display: none;
+    }
+
+    .nav-elements-container {
+        position: absolute;
+        top: -400%;
+        right: 0;
+        width: 100%;
+        min-height: 260px;
+        background: #fff;
+        display: flex;
+        flex-direction: column;
+        padding: 20px 30px;
+        gap: 20px;
+        transition: all 0.5s ease;
+    }
+
+    .nav-elements-container.active {
+        top: 88px;
+        transition: all 0.5s ease;
+    }
+
+    .nav-elements-container,
+    .nav-list {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .navbar {
+        padding: 25px 30px;
+    }
+
+    /* banks section */
+
+    .banks-heading {
+        font-size: 26px;
+    }
+
+    /* random section */
+
+    #random h1 {
+        font-size: 30px;
+    }
+
+    .features-container {
+        gap: 20px;
+    }
+
+    .features p {
+        font-size: 17px;
+    }
+
+    .random-description {
+        font-size: 18px;
+        width: 80%;
+    }
 
     /* compare section */
 
@@ -1302,14 +1600,76 @@ body {
     .cta-btn-2 {
         font-size: 16px;
     }
+
+    /* customer section */
+
+    #customer {
+        flex-direction: column;
+        padding: 0 40px 30px;
+    }
+
+    .list-of-customers {
+        margin-top: 30px;
+    }
+
+    .customer-content h2 {
+        font-size: 18px;
+        margin-bottom: 30px;
+        width: 100%;
+    }
 }
 
 @media (max-width: 700px) {
+
+    /* home section */
+
+    .customer-img-container img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .content h2 {
+        font-size: 35px;
+    }
+
+    .content h1 {
+        font-size: 45px;
+    }
+
+    .content p {
+        font-size: 17px;
+    }
+
+    .apply-now-btn {
+        font-size: 17px;
+        padding: 10px;
+        margin-top: 30px;
+    }
+
+    .home-image img {
+        height: 350px;
+    }
 
     /* achievements section */
 
     #achievements {
         padding: 70px 0 50px;
+    }
+
+    /* random section */
+
+    #random h1 {
+        font-size: 24px;
+        padding: 0 25px;
+    }
+
+    .features-container {
+        flex-direction: column;
+    }
+
+    .random-description {
+        font-size: 17px;
+        width: 85%;
     }
 
     /* compare section */
@@ -1334,6 +1694,59 @@ body {
 
     .compare-content button {
         padding: 10px 40px;
+    }
+
+    /* customer section */
+
+    .head-img img {
+        width: 120px;
+        margin: 5px 0;
+    }
+
+    .top-of-list h3 {
+        font-size: 17px;
+    }
+
+    .top-of-list p {
+        font-size: 13px;
+    }
+
+    .customer-content h3 {
+        font-size: 16px;
+    }
+
+    .customer-content h1 {
+        font-size: 26px;
+    }
+
+    .customer-content h2 {
+        font-size: 16px;
+        margin-bottom: 20px;
+    }
+
+    .customer-img img {
+        width: 30px;
+        height: 30px;
+    }
+
+    .list-of-customers {
+        padding: 20px;
+    }
+
+    .customer-info {
+        margin-left: 8px;
+    }
+
+    .list {
+        padding-top: 20px;
+    }
+
+    .list-item p {
+        font-size: 16px;
+    }
+
+    .customer-list-container {
+        padding: 40px;
     }
 
     /* faq section */
@@ -1365,6 +1778,7 @@ body {
     .footer-top {
         grid-template-columns: 1fr;
         gap: 15px;
+        padding: 0 0 20px;
     }
 
     .social-links {
@@ -1405,7 +1819,10 @@ body {
 
     .footer-bottom ul {
         font-size: 16px;
-        gap: 20px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+        width: 100%;
     }
 
     .footer-bottom h3 {
@@ -1416,9 +1833,31 @@ body {
     .footer-bottom h4 {
         font-size: 15px;
     }
+
+    /* whats-app button */
+
+    .whats-app {
+        width: 50px;
+        height: 50px;
+        bottom: 15px;
+        right: 15px;
+        font-size: 28px;
+    }
 }
 
 @media (max-width: 600px) {
+
+    /* home section */
+
+    #home {
+        padding: 0 20px;
+    }
+
+    /* banks section */
+
+    .banks-logos img {
+        width: 130px;
+    }
 
     /* achievements section */
 
@@ -1436,6 +1875,10 @@ body {
 
     .compare-image img {
         width: 400px;
+    }
+
+    .compare-div {
+        padding: 40px 30px;
     }
 
     .compare-content {
@@ -1459,9 +1902,98 @@ body {
     .description {
         font-size: 17px;
     }
+
+    /* customer section */
+
+    .customer-list-container {
+        padding: 20px;
+    }
+
+    .customer-list-container {
+        height: 500px;
+    }
+
+    /* footer */
+
+    .footer {
+        padding: 60px 30px 40px;
+    }
+
+    .product .heading,
+    .about .heading,
+    .contact .heading {
+        font-size: 20px;
+        margin-bottom: 12px;
+    }
+
+    .product li,
+    .about li,
+    .contact li {
+        margin-bottom: 11px;
+        font-size: 16px;
+    }
+
+    .footer-bottom {
+        margin-top: 20px;
+    }
 }
 
 @media (max-width: 500px) {
+
+    /* home section */
+
+    .customer-tab {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+        margin-bottom: 10px;
+    }
+
+    .customer-img-container img {
+        width: 30px;
+        height: 30px;
+    }
+
+    .content h2 {
+        font-size: 30px;
+    }
+
+    .content h1 {
+        font-size: 40px;
+        line-height: 1.3;
+    }
+
+    .content p {
+        font-size: 16px;
+    }
+
+    .apply-now-btn {
+        font-size: 16px;
+        padding: 10px;
+        margin-top: 20px;
+    }
+
+    .trust-count {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .home-image {
+        margin-top: 10px;
+    }
+
+    .home-image img {
+        height: 300px;
+    }
+
+    /* banks section */
+
+    .banks-heading {
+        font-size: 24px;
+        padding: 0 20px;
+        text-align: center;
+    }
 
     /* compare section */
 
@@ -1469,10 +2001,48 @@ body {
         padding: 10px 25px;
     }
 
-    /* compare section */
-
     .compare-image img {
         width: 350px;
+    }
+
+    /* customer section */
+
+    #customer {
+        padding: 0 30px 30px;
+    }
+
+    .head-img img {
+        width: 110px;
+        margin: 5px 0;
+    }
+
+    .head-line {
+        width: 50px;
+        height: 7px;
+    }
+
+    .top-of-list h3 {
+        font-size: 15px;
+    }
+
+    .top-of-list p {
+        font-size: 12px;
+    }
+
+    .customer-info h3 {
+        font-size: 14px;
+    }
+
+    .customer-info p {
+        font-size: 12px;
+    }
+
+    .customer-amount-container h3 {
+        font-size: 14px;
+    }
+
+    .customer-amount-container p {
+        font-size: 12px;
     }
 
     /* faq section */
@@ -1487,9 +2057,63 @@ body {
     .button-group {
         flex-direction: column;
     }
+
+    /* footer */
+
+    .footer {
+        padding: 60px 20px 30px;
+    }
+}
+
+@media (max-width: 450px) {
+
+    /* customer section */
+
+    .customer-list-container {
+        height: 450px;
+    }
+
+    .top-of-list h3 {
+        font-size: 13px;
+    }
+
+    .list-of-customers {
+        padding: 15px;
+    }
+
+    .customer-info h3 {
+        font-size: 10px;
+    }
+
+    .customer-info p {
+        font-size: 8px;
+    }
+
+    .customer-amount-container h3 {
+        font-size: 10px;
+    }
+
+    .customer-amount-container p {
+        font-size: 8px;
+    }
 }
 
 @media (max-width: 400px) {
+
+    /* home section */
+
+    .home-image img {
+        width: 90%;
+        height: auto;
+    }
+
+    /* banks section */
+
+    .banks-logos {
+        flex-direction: column;
+        width: 100%;
+        align-items: flex-start;
+    }
 
     /* compare section */
 
