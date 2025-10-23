@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMI Calculator</title>
+    <!-- font awesome link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- chart js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- navbar css -->
+    <link rel="stylesheet" href="../css/navbar.css">
+    <!-- footer css -->
+    <link rel="stylesheet" href="../css/footer.css">
+    <!-- emi calculator css -->
+    <link rel="stylesheet" href="../css/emi.css">
+</head>
+
+<body>
+
+    <!-- navbar -->
+    <div class="navbar">
+        <a href="../index.html" class="logo">
+            <img src="../assests/logo/logo2.png" alt="logo">
+        </a>
+
+        <div class="nav-elements-container">
+            <ul class="nav-list">
+                <li><a href="#home">Home loan</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">EMI Calculator</a></li>
+                <li><a href="#">Blog</a></li>
+            </ul>
+
+            <button class="get-started">Apply now</button>
+        </div>
+
+        <div class="menu-btn"><i class="fa-solid fa-bars"></i></div>
+        <div class="menu-btn-2 hidden"><i class="fa-solid fa-xmark"></i></div>
+    </div>
+
+    <!-- container -->
+    <div class="container">
+
+        <!-- content -->
+        <div class="content">
+            <h2 class="heading">💰 EMI Calculator</h2>
+
+            <div class="input-group">
+                <label for="loanAmount">Loan Amount (₹)</label>
+                <input type="number" id="loanAmount" placeholder="Enter loan amount" />
+            </div>
+
+            <div class="input-group">
+                <label for="interestRate">Interest Rate (% per annum)</label>
+                <input type="number" id="interestRate" placeholder="Enter interest rate" />
+            </div>
+
+            <div class="input-group">
+                <label for="loanTenure">Loan Tenure (years)</label>
+                <input type="number" id="loanTenure" placeholder="Enter tenure in years" />
+            </div>
+
+            <button class="calcuate-btn" onclick="calculateEMI()">Calculate EMI</button>
+        </div>
+
+        <!-- results + chart -->
+        <div class="results-container">
+            <div class="chart-container">
+                <canvas id="emiChart"></canvas>
+            </div>
+
+            <div class="results">
+                <div class="montly-emi">
+                    <p>Monthly EMI:</p>
+                    <p id="emiResult">₹0</p>
+                </div>
+                <div class="interest">
+                    <p>Interest Payable:</p>
+                    <p id="totalInterest">₹0</p>
+                </div>
+                <div class="total">
+                    <p>Total Payment:</p>
+                    <p id="totalPayment">₹0</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- footer -->
+    <div class="footer">
+        <div class="footer-top">
+            <div class="footer-logo">
+                <div class="logo-img">
+                    <img src="../assests/logo/logo.png" alt="logo">
+                </div>
+
+                <div class="social-links">
+                    <div class="icon-wrap">
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                    <div class="icon-wrap">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </div>
+                    <div class="icon-wrap">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </div>
+                    <div class="icon-wrap">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product">
+                <h3 class="heading">Product</h3>
+                <ul>
+                    <li>Home Loan</li>
+                    <li>EMI Calculator</li>
+                    <li>Blog</li>
+                </ul>
+            </div>
+
+            <div class="about">
+                <h3 class="heading">About Us</h3>
+                <ul>
+                    <li>Home</li>
+                    <li>About Us</li>
+                    <li>Contact Us</li>
+                </ul>
+            </div>
+
+            <div class="contact">
+                <h3 class="heading">Contact Us</h3>
+                <ul>
+                    <li>cervine@mydeer.com</li>
+                    <li>B226 Omaxe NRI City <br>
+                        Gautam Buddha Nagar - 201310</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <ul>
+                <li>Terms of Use</li>
+                <li>Privacy Policy</li>
+                <li>Disclaimer</li>
+            </ul>
+
+            <h3>Copyright © 2019 Cervine. All Rights Reserved.</h3>
+            <h4>Designed & Developed by Creative Soul</h4>
+        </div>
+    </div>
+
+    <!-- js file for menu -->
+    <script src="../js/menu.js"></script>
+    <!-- js file for emi calculation -->
+    <script src="../js/emi.js"></script>
+
+</body>
+
+</html>
