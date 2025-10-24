@@ -113,16 +113,12 @@ body {
 
 @media (max-width: 1200px) {
 
-    /* navbar */
-
     .navbar {
         padding: 25px 80px;
     }
 }
 
 @media (max-width: 1100px) {
-
-    /* navbar */
 
     .logo img {
         height: 50px;
@@ -144,8 +140,6 @@ body {
 
 @media (max-width: 1000px) {
 
-    /* navbar */
-
     .navbar {
         padding: 25px 50px;
     }
@@ -154,8 +148,6 @@ body {
 /* navbar toogles here */
 
 @media (max-width: 900px) {
-
-    /* navbar */
 
     .menu-btn {
         display: block;
@@ -197,5 +189,12 @@ body {
 
     .navbar {
         padding: 25px 30px;
+    }
+}
+
+@media (max-width: 700px) {
+
+    .navbar {
+        padding: 15px 30px;
     }
 }
