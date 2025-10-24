@@ -1315,7 +1315,7 @@ body {
     /* banks section */
 
     #banks {
-        padding: 60px 0 80px;
+        padding: 80px 0;
         scroll-margin-top: 100px;
     }
 }
@@ -1443,7 +1443,7 @@ body {
     /* banks section */
 
     #banks {
-        padding: 60px 0 80px;
+        padding: 70px 0 80px;
     }
 
     .banks-logos {
@@ -1643,7 +1643,8 @@ body {
 
     #customer {
         flex-direction: column;
-        padding: 0 40px 30px;
+        padding: 0 40px 60px;
+        gap: 30px;
     }
 
     .list-of-customers {
@@ -2031,7 +2032,7 @@ body {
     /* customer section */
 
     #customer {
-        padding: 0 30px 30px;
+        padding: 0 30px 60px;
     }
 
     .head-img img {
