@@ -73,6 +73,17 @@ body {
     cursor: pointer;
 }
 
+.product li a,
+.about li a,
+.contact li a {
+    text-decoration: none;
+    color: #dbdbe0;
+}
+
+.contact li a:hover {
+    text-decoration: underline;
+}
+
 .product li:hover,
 .about li:hover,
 .footer-bottom ul li:hover {
@@ -113,18 +124,6 @@ body {
     align-items: center;
     flex-direction: column;
     margin-top: 30px;
-}
-
-.footer-bottom ul {
-    display: flex;
-    flex-direction: row;
-    gap: 30px;
-    font-size: 18px;
-    margin-bottom: 30px;
-}
-
-.footer-bottom ul li {
-    cursor: pointer;
 }
 
 .footer-bottom h3 {
@@ -202,14 +201,6 @@ body {
 
     .logo-img img {
         height: 90px;
-    }
-
-    .footer-bottom ul {
-        font-size: 16px;
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 15px;
-        width: 100%;
     }
 
     .footer-bottom h3 {
