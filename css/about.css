@@ -27,7 +27,7 @@ body {
 /* header */
 
 #header {
-    padding: 115px 0 0;
+    padding: 100px 0 0;
 }
 
 .top-header {
@@ -150,7 +150,7 @@ body {
 
 #achievements-about {
     text-align: center;
-    padding: 80px 20px;
+    padding: 80px 0;
     background: #f8fafc;
 }
 
@@ -383,4 +383,305 @@ body {
     z-index: 9999;
     cursor: pointer;
     text-decoration: none;
+}
+
+/* responsiveness */
+
+@media (max-width: 1250px) {
+
+    /* header */
+
+    #header {
+        padding: 90px 0 0;
+    }
+
+    .top-header {
+        padding: 0 80px;
+    }
+
+    .header-content h2,
+    .header-content h4 {
+        width: 90%;
+    }
+
+    .header-image {
+        margin-left: 0;
+    }
+
+    .header-image img {
+        width: 400px;
+    }
+
+    /* mision vision section */
+
+    #mission-vision {
+        padding: 60px 0;
+    }
+
+    /* achievements section */
+
+    .achievements-grid {
+        padding: 0 30px;
+    }
+
+    /* why us section */
+
+    #why-us {
+        padding: 60px 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .why-us-list {
+        width: 90%;
+    }
+}
+
+@media (max-width: 1200px) {
+
+    /* header */
+
+    .top-header {
+        padding: 0 50px;
+    }
+
+    .header-content h2 {
+        font-size: 35px;
+        width: 70%;
+    }
+
+    .header-content h4 {
+        width: 80%;
+        font-size: 18px;
+    }
+
+    .apply-now {
+        font-size: 18px;
+    }
+
+    /* mission vision section */
+
+    .mission-vision-heading,
+    .achievements-heading,
+    .why-us-heading,
+    .faq-heading {
+        font-size: 32px;
+    }
+
+    /* achievements section */
+
+    .achievement-card {
+        width: 400px;
+    }
+
+    /* why us section */
+
+    .why-us-list {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .why-us-item {
+        width: 300px;
+    }
+
+    /* faq section */
+
+    .faq-container {
+        width: 80%;
+    }
+
+    .question,
+    .answer {
+        width: 100%;
+    }
+}
+
+@media (max-width: 1100px) {
+
+    /* header */
+
+    #header {
+        padding: 80px 0 0;
+    }
+
+    .top-header {
+        padding: 40px;
+        flex-direction: column;
+        height: auto;
+        gap: 50px;
+        align-items: flex-start;
+    }
+
+    /* why us section */
+
+    .why-us-item {
+        width: 400px;
+    }
+}
+
+@media (max-width: 1000px) {
+
+    /* mision vision section */
+
+    .mission-vision-item {
+        width: 90%;
+        max-width: none;
+        flex: unset;
+    }
+}
+
+@media (max-width: 920px) {
+
+    /* why us section */
+
+    .why-us-item {
+        width: 100%;
+    }
+}
+
+@media (max-width: 900px) {
+
+    /* mission vision section */
+
+    .mission-vision-heading,
+    .achievements-heading,
+    .why-us-heading,
+    .faq-heading {
+        font-size: 26px;
+    }
+
+    /* achievements section */
+
+    .achievement-card {
+        width: 350px;
+    }
+
+    /* faq section */
+
+    #mini-faq p {
+        text-align: center;
+        width: 80%;
+    }
+
+    .faq-container {
+        width: 90%;
+    }
+
+    .question h3 {
+        font-size: 18px;
+    }
+
+    .question i {
+        font-size: 18px;
+    }
+
+    .answer span {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 800px) {
+
+    /* achievements section */
+
+    .achievement-card {
+        width: 100%;
+    }
+}
+
+@media (max-width: 700px) {
+
+    /* header */
+
+    .top-header {
+        padding: 30px;
+    }
+
+    .header-content h2,
+    .header-content h4 {
+        width: 100%;
+    }
+
+    .header-content h2 {
+        font-size: 30px;
+    }
+
+    .header-content h4 {
+        font-size: 16px;
+    }
+
+    /* achievements section */
+
+    .achievement-badges {
+        padding: 0 30px;
+    }
+
+    /* faq section */
+
+    .faq-heading {
+        padding: 0 30px;
+    }
+
+    /* faq section */
+
+    #mini-faq p {
+        font-size: 16px;
+    }
+
+    .question-wrap {
+        margin-bottom: 15px;
+    }
+
+    .question {
+        padding: 20px 5px;
+    }
+}
+
+@media (max-width: 550px) {
+
+    /* achievements section */
+
+    .achievements-heading {
+        padding: 0 30px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    /* header */
+
+    .top-header {
+        padding: 30px 20px;
+    }
+
+    .header-image img {
+        width: 100%;
+    }
+
+    /* faq section */
+
+    .faq-heading {
+        font-size: 22px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    /* header */
+
+    .apply-now {
+        min-width: unset;
+        width: 100%;
+    }
+
+    /* mission vision section */
+
+    .mission-vision-heading {
+        padding: 0 30px;
+    }
 }

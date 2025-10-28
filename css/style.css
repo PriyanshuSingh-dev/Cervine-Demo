@@ -1079,8 +1079,8 @@ body {
         margin-left: -100px;
     }
 
-    .home-image img {
-        height: 350px;
+    .compare-image img {
+        width: 450px;
     }
 
     /* customer section */
@@ -1455,6 +1455,12 @@ body {
         flex-wrap: wrap;
         align-items: center;
         justify-content: center;
+    }
+
+    /* compare section */
+
+    .compare-image img {
+        width: 400px;
     }
 
     /* review section */

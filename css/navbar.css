@@ -27,7 +27,7 @@ body {
 /* navbar */
 
 .navbar {
-    padding: 25px 120px;
+    padding: 15px 120px;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
@@ -76,13 +76,17 @@ body {
 .get-started {
     padding: 8px 16px;
     border: 3px solid #1b5389;
-    color: #1b5389;
     border-radius: 10px;
     font-size: 18px;
     font-weight: 500;
     cursor: pointer;
     background-color: transparent;
     transition: all 0.3s ease;
+}
+
+.get-started a {
+    text-decoration: none;
+    color: #1b5389;
 }
 
 .get-started:hover {
@@ -114,7 +118,7 @@ body {
 @media (max-width: 1200px) {
 
     .navbar {
-        padding: 25px 80px;
+        padding: 15px 80px;
     }
 }
 
@@ -141,7 +145,7 @@ body {
 @media (max-width: 1000px) {
 
     .navbar {
-        padding: 25px 50px;
+        padding: 15px 50px;
     }
 }
 
@@ -177,7 +181,7 @@ body {
     }
 
     .nav-elements-container.active {
-        top: 88px;
+        top: 84px;
         transition: all 0.5s ease;
     }
 
@@ -188,7 +192,7 @@ body {
     }
 
     .navbar {
-        padding: 25px 30px;
+        padding: 15px 30px;
     }
 }
 
