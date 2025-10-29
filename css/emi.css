@@ -82,6 +82,7 @@ input:focus {
     background: #667eea;
     color: white;
     font-size: 18px;
+    font-weight: 500;
     border-radius: 10px;
     cursor: pointer;
     transition: background 0.3s;
